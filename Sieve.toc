@@ -4,6 +4,7 @@
 ## Author: babyhuey
 ## Version: @project-version@
 ## SavedVariables: SieveDB
+## X-Curse-Project-ID: 1862290
 ## IconTexture: Interface\Icons\INV_Misc_Bag_08
 
 Rules.lua

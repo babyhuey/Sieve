@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Sieve
+## Notes: Loot filter: choose item types that never go in your bags. /sieve
+## Author: babyhuey
+## Version: @project-version@
+## SavedVariables: SieveDB
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+
+Rules.lua
+Loot.lua
+UI.lua

@@ -3,3 +3,4 @@ package-as: Sieve
 ignore:
   - README.md
   - .github
+  - media
